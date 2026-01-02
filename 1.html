@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    <script>
+    const me = {
+  name: '라이캣',
+  address: '제주도 제주시 인다 1길',
+  phoneNum: '010-0000-0000',
+  canWalk: function () {
+    console.log('라이캣이 걷는다.');
+  },
+  teaching: function (student) {
+    student.levelUp();
+  },
+};
+function Factory() {}
+let robot1 = new Factory();
+robot1 instanceof Factory 
+
+function NewFactory(name) {
+  this.name = name;
+  this.sayYourName = function () {
+    console.log(`삐리비리. 제 이름은 ${this.name}입니다. 주인님.`);
+  };
+}
+const myFirst0bj = new NewFactory('깡통1호');
+this.name = name;
+this.sayYourName = function () {
+console.log('삐리비리. 제 이름은 ${this.name} 입니다. 
+}
+function NewFactory(name) {
+  this.nmae = name;
+  this.sayYourName = function () {
+    console.log('삐리비리. 제 이름은 ${this.name}입니다. 주인님'); };
+  } const myFoodBot1 = new foodbot([''])
+  myFoodBot1
+
+  function FoodPicker(foodNames) {
+    this.sayMenu = () => {
+      Math.floor (Math.random) * foodNames. length // 0~1 사이의 램덤한 수를 반환 ==> 0 ~ 0.999999....
+      0 ~ 4.999999..... ==> 0 ~ 4
+
+      console.log('오늘의 메뉴는 ${menu[0]} 입니다!' );
+    }
+  }
+const menubot = new FoodPicker(['된장국', '청국장','짜장면','라면','고등어구이']);
+FoodPicker {menu: Array(2)}
+console.log('오늘의 메뉴는 ${this.menu[0]} 입니다!');
+
+menuBot.sayMenu === 
+menubot FoodPicker {menu : }
+
+ FoodPicker.prototype.sayMenu = function () {
+
+            const randomNum = Math.floor(Math.random() * this.menu.length);  // 0~1 사이의 램덤한 수를 반환 ==> 0 ~ 0.9999999.... ==> 0 ~ 4.9999999.... ==> 0 ~ 4
+
+            console.log(`오늘의 메뉴는 ${this.menu[randomNum]} 입니다!`);
+        };
+        function Test() {}
+ 
+const obj = new Test();
+ 
+obj.__proto__ === Test.prototype;
+</script>
+</body>
+</html>
